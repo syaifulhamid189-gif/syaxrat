@@ -5,10 +5,10 @@ import requests, os
 app = Flask(__name__)
 
 # Yahan apna Telegram Bot Token daalna hai
-TELEGRAM_BOT_TOKEN = "8430719482:AAG2jY9ssIFNlLYXGLPnxktKwc9QHV1xbTU"
+TELEGRAM_BOT_TOKEN = "8345594523:AAFVCTTDUNthu9Kz3cve8WzBHzeTG8YdoAg"
 
 # Yahan apna Telegram Chat ID daalna hai
-TELEGRAM_CHAT_ID = "7695071336"
+TELEGRAM_CHAT_ID = "8345594523"
 
 # Yahan apna secret (kisi bhi random string jese 'mysecret123') daalna hai
 WEBHOOK_SECRET = "MackMehrab_2025_secret"
